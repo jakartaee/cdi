@@ -595,7 +595,7 @@ The default _bean discovery mode_ for a bean archive is `annotated`, and such a 
 
 If the _bean discovery mode_ is `annotated` then:
 
-* bean classes that don't have _bean defining annotation_ (as defined in <<bean_defining_annotations>>) are not discovered, and
+* bean classes that don't have a _bean defining annotation_ (as defined in <<bean_defining_annotations>>) are not discovered, and
 * producer methods (as defined in <<producer_method>>) whose bean class does not have a _bean defining annotation_ are not discovered, and
 * producer fields (as defined in <<producer_field>>) whose bean class does not have a _bean defining annotation_ are not discovered, and
 * disposer methods (as defined in <<disposer_method>>) whose bean class does not have a _bean defining annotation_ are not discovered, and
@@ -606,7 +606,7 @@ If the _bean discovery mode_ is `annotated` then:
 ==== Bean defining annotations
 
 A bean class may have a _bean defining annotation_, allowing it to be placed anywhere in an application, as defined in <<bean_archive>>.
-A bean class with a _bean defining annotation_ is said to be an _implicit bean_.
+A bean class that has a _bean defining annotation_ is said to be an _implicit bean_.
 
 The set of bean defining annotations contains:
 
@@ -616,7 +616,7 @@ The set of bean defining annotations contains:
 * all stereotype annotations (i.e. annotations annotated with `@Stereotype`),
 * and the `@Dependent` scope annotation.
 
-If one of these annotations is declared on a bean class, then the bean class is said to have a bean defining annotation.
+If one of these annotations is declared directly on a bean class, then the bean class is said to have a bean defining annotation.
 For example, this dependent scoped bean has a bean defining annotation:
 
 [source,java]
