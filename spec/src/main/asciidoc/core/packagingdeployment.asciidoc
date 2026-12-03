@@ -110,7 +110,7 @@ The container automatically discovers managed beans (according to the rules of <
 ==== Type discovery
 
 First the container must discover types.
-The container discovers each Java class with a bean defining annotation in an implicit bean archive.
+The container discovers each Java class that directly declares a bean defining annotation in an implicit bean archive.
 
 The container must also execute the `@Discovery` phase of build compatible extensions and discover all classes added using the `ScannedClasses` API.
 
