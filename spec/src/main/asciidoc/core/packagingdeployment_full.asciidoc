@@ -47,7 +47,7 @@ An _explicit bean archive_ is an archive which contains a `beans.xml` file with 
 An _implicit bean archive_ is:
 
 * an archive which contains a `beans.xml` file that is empty, or,
-* any other archive which contains one or more bean classes with a bean defining annotation as defined in <<bean_defining_annotations>>.
+* any other archive which contains one or more bean classes that directly declare a bean defining annotation as defined in <<bean_defining_annotations>>.
 
 When determining which archives are bean archives, the container must consider:
 
@@ -115,7 +115,7 @@ First the container must discover types.
 The container discovers:
 
 * each Java class, interface (excluding the special kind of interface declaration _annotation type_) or enum deployed in an explicit bean archive, and
-* each Java class with a bean defining annotation in an implicit bean archive,
+* each Java class that directly declares a bean defining annotation in an implicit bean archive,
 
 that is not excluded from discovery by an _exclude filter_ as defined in <<exclude_filters>>.
 
@@ -197,7 +197,7 @@ An explicit bean archive may be marked as 'trimmed' by adding the `<trim />` ele
 </beans>
 ----
 
-If an explicit bean archive contains the `<trim/>` element in its `beans.xml` file, types that don't have either a bean defining annotation (as defined in <<bean_defining_annotations>>) or any scope annotation, are removed from the set of discovered types.
+If an explicit bean archive contains the `<trim/>` element in its `beans.xml` file, types that don't directly declare a bean defining annotation (as defined in <<bean_defining_annotations>>) or any scope annotation are removed from the set of discovered types.
 
 If an archive other than an explicit bean archive is marked as 'trimmed', the container automatically detects it and treats it as a deployment problem.
 

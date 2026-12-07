@@ -37,7 +37,7 @@ If a decorator has any scope other than `@Dependent`, non-portable behavior resu
 
 === Bean defining annotations in {cdi_full}
 
-In addition to bean defining annotations defined in <<bean_defining_annotations>>, the following bean defining annotations are present:
+In addition to bean defining annotations defined in <<bean_defining_annotations>>, the following bean defining annotations exist:
 
 * `@SessionScoped` and `@ConversationScoped` annotations,
 * `@Decorator` annotation.
